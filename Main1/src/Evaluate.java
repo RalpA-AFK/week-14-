@@ -1,11 +1,11 @@
 import java.util.*;
 public class Evaluate {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        Scanner src = new Scanner(System.in);
         Deque<String> op = new ArrayDeque<>();
         Deque<Double> val = new ArrayDeque<>();
-        while (sc.hasNext()) {
-            String t = sc.next();
+        while (src.hasNext()) {
+            String t = src.next();
             if (t.equals("(")) continue;
             if (t.equals("+") || t.equals("-") || t.equals("*") || t.equals("/") || t.equals("sqrt")) {
                 op.push(t);
